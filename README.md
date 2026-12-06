@@ -2,9 +2,9 @@
 
 A serverless, GitHub-native multiplayer chess game powered entirely by Pull Requests, GitHub Actions, `python-chess`, and a live SVG chessboard rendered directly in this README.
 
-![Status: In Progress](https://img.shields.io/badge/Status-In%20Progress-2ea44f?style=for-the-badge) ![Turn: Black to move](https://img.shields.io/badge/Turn-Black%20to%20move-1f2937?style=for-the-badge)
+![Status: In Progress](https://img.shields.io/badge/Status-In%20Progress-2ea44f?style=for-the-badge) ![Turn: White to move](https://img.shields.io/badge/Turn-White%20to%20move-f0d9b5?style=for-the-badge)
 
-> **Current Turn:** ⬛ **Black to move**
+> **Current Turn:** ⬜ **White to move**
 
 ---
 
@@ -19,12 +19,12 @@ A serverless, GitHub-native multiplayer chess game powered entirely by Pull Requ
 | Field | Value |
 | :--- | :--- |
 | **White Player** | `@sksmagr23` |
-| **Black Player** | _Waiting for player_ |
-| **Current Turn** | ⬛ **Black to move** |
-| **Game Status** | Black to move. |
-| **Last Move** | **e3** (`e2e3`) by White (`@sksmagr23`) — PR #2 |
-| **Total Moves** | `1` |
-| **FEN** | `rnbqkbnr/pppppppp/8/8/8/4P3/PPPP1PPP/RNBQKBNR b KQkq - 0 1` |
+| **Black Player** | `@sakshamai24` |
+| **Current Turn** | ⬜ **White to move** |
+| **Game Status** | White to move. |
+| **Last Move** | **c5** (`c7c5`) by Black (`@sakshamai24`) — PR #4 |
+| **Total Moves** | `2` |
+| **FEN** | `rnbqkbnr/pp1ppppp/8/2p5/8/4P3/PPPP1PPP/RNBQKBNR w KQkq - 0 2` |
 | **PGN** | [game/game.pgn](game/game.pgn) |
 
 ---
@@ -33,7 +33,7 @@ A serverless, GitHub-native multiplayer chess game powered entirely by Pull Requ
 
 | Move | White | Black |
 | ---: | :---: | :---: |
-| 1 | `e3` | `—` |
+| 1 | `e3` | `c5` |
 
 ---
 
