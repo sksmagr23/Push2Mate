@@ -18,22 +18,20 @@ A serverless, GitHub-native multiplayer chess game powered entirely by Pull Requ
 
 | Field | Value |
 | :--- | :--- |
-| **White Player** | `@sksmagr23` |
-| **Black Player** | `@sakshamai24` |
+| **White Player** | _Waiting for player_ |
+| **Black Player** | _Waiting for player_ |
 | **Current Turn** | ⬜ **White to move** |
 | **Game Status** | White to move. |
-| **Last Move** | **c5** (`c7c5`) by Black (`@sakshamai24`) — PR #4 |
-| **Total Moves** | `2` |
-| **FEN** | `rnbqkbnr/pp1ppppp/8/2p5/8/4P3/PPPP1PPP/RNBQKBNR w KQkq - 0 2` |
+| **Last Move** | _None yet_ |
+| **Total Moves** | `0` |
+| **FEN** | `rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1` |
 | **PGN** | [game/game.pgn](game/game.pgn) |
 
 ---
 
 ## Move History
 
-| Move | White | Black |
-| ---: | :---: | :---: |
-| 1 | `e3` | `c5` |
+_No moves played yet. Open a Pull Request titled `/move e2e4` to make the opening move!_
 
 ---
 

@@ -87,12 +87,6 @@
     <rect id="sq-g1" x="488" y="536" width="72" height="72" fill="#006699" stroke="#000000" stroke-width="1"/>
     <rect id="sq-h1" x="560" y="536" width="72" height="72" fill="#99CCFF" stroke="#000000" stroke-width="1"/>
   </g>
-  <g id="last-move-highlight">
-    <rect id="highlight-from-c7" x="201" y="105" width="70" height="70" fill="#FACC15" fill-opacity="0.45"/>
-    <rect x="202" y="106" width="68" height="68" fill="none" stroke="#FACC15" stroke-width="2.5" stroke-opacity="0.9"/>
-    <rect id="highlight-to-c5" x="201" y="249" width="70" height="70" fill="#FACC15" fill-opacity="0.62"/>
-    <rect x="202" y="250" width="68" height="68" fill="none" stroke="#FACC15" stroke-width="3"/>
-  </g>
   <rect id="board-frame" x="56" y="32" width="576" height="576" fill="none" stroke="#000000" stroke-width="1.8"/>
   <g id="coordinates" fill="#000000" font-family="Arial, Helvetica, ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="400" text-anchor="middle" dominant-baseline="central">
     <text x="28" y="68">8</text>
@@ -123,17 +117,17 @@
     <g id="piece-h8" transform="translate(564,36) scale(1.0000)"><use href="#black-rook" xlink:href="#black-rook"/></g>
     <g id="piece-a7" transform="translate(60,108) scale(1.0000)"><use href="#black-pawn" xlink:href="#black-pawn"/></g>
     <g id="piece-b7" transform="translate(132,108) scale(1.0000)"><use href="#black-pawn" xlink:href="#black-pawn"/></g>
+    <g id="piece-c7" transform="translate(204,108) scale(1.0000)"><use href="#black-pawn" xlink:href="#black-pawn"/></g>
     <g id="piece-d7" transform="translate(276,108) scale(1.0000)"><use href="#black-pawn" xlink:href="#black-pawn"/></g>
     <g id="piece-e7" transform="translate(348,108) scale(1.0000)"><use href="#black-pawn" xlink:href="#black-pawn"/></g>
     <g id="piece-f7" transform="translate(420,108) scale(1.0000)"><use href="#black-pawn" xlink:href="#black-pawn"/></g>
     <g id="piece-g7" transform="translate(492,108) scale(1.0000)"><use href="#black-pawn" xlink:href="#black-pawn"/></g>
     <g id="piece-h7" transform="translate(564,108) scale(1.0000)"><use href="#black-pawn" xlink:href="#black-pawn"/></g>
-    <g id="piece-c5" transform="translate(204,252) scale(1.0000)"><use href="#black-pawn" xlink:href="#black-pawn"/></g>
-    <g id="piece-e3" transform="translate(348,396) scale(1.0000)"><use href="#white-pawn" xlink:href="#white-pawn"/></g>
     <g id="piece-a2" transform="translate(60,468) scale(1.0000)"><use href="#white-pawn" xlink:href="#white-pawn"/></g>
     <g id="piece-b2" transform="translate(132,468) scale(1.0000)"><use href="#white-pawn" xlink:href="#white-pawn"/></g>
     <g id="piece-c2" transform="translate(204,468) scale(1.0000)"><use href="#white-pawn" xlink:href="#white-pawn"/></g>
     <g id="piece-d2" transform="translate(276,468) scale(1.0000)"><use href="#white-pawn" xlink:href="#white-pawn"/></g>
+    <g id="piece-e2" transform="translate(348,468) scale(1.0000)"><use href="#white-pawn" xlink:href="#white-pawn"/></g>
     <g id="piece-f2" transform="translate(420,468) scale(1.0000)"><use href="#white-pawn" xlink:href="#white-pawn"/></g>
     <g id="piece-g2" transform="translate(492,468) scale(1.0000)"><use href="#white-pawn" xlink:href="#white-pawn"/></g>
     <g id="piece-h2" transform="translate(564,468) scale(1.0000)"><use href="#white-pawn" xlink:href="#white-pawn"/></g>

@@ -1,15 +1,9 @@
 {
   "initial_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-  "fen": "rnbqkbnr/pp1ppppp/8/2p5/8/4P3/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
-  "moves": [
-    "e2e3",
-    "c7c5"
-  ],
-  "moves_san": [
-    "e3",
-    "c5"
-  ],
-  "pgn": "[Event \"Push2Mate\"]\n[Site \"GitHub\"]\n[Date \"????.??.??\"]\n[Round \"1\"]\n[White \"sksmagr23\"]\n[Black \"sakshamai24\"]\n[Result \"*\"]\n\n1. e3 c5 *\n",
+  "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "moves": [],
+  "moves_san": [],
+  "pgn": "[Event \"Push2Mate\"]\n[Site \"GitHub\"]\n[Date \"????.??.??\"]\n[Round \"1\"]\n[White \"?\"]\n[Black \"?\"]\n[Result \"*\"]\n\n*\n",
   "turn": "white",
   "status": "in_progress",
   "status_message": "White to move.",
@@ -19,23 +13,12 @@
   "in_check": false,
   "check_square": null,
   "players": {
-    "white": "sksmagr23",
-    "black": "sakshamai24"
+    "white": null,
+    "black": null
   },
   "allow_same_player": false,
-  "last_move": {
-    "uci": "c7c5",
-    "san": "c5",
-    "from_square": "c7",
-    "to_square": "c5",
-    "color": "black",
-    "player": "sakshamai24",
-    "pr_number": 4
-  },
-  "total_moves": 2,
-  "last_pr_number": 4,
-  "processed_prs": [
-    2,
-    4
-  ]
+  "last_move": null,
+  "total_moves": 0,
+  "last_pr_number": null,
+  "processed_prs": []
 }
